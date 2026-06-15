@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: vk-bot-22731
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
